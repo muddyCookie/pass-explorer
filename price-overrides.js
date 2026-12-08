@@ -2,7 +2,7 @@
 // Keep park definitions in `parks.js` price-free and update prices here.
 
 window.priceOverridesMeta = {
-  "generatedAt": "2026-12-08T01:46:51.238Z",
+  "generatedAt": "2026-12-08T22:52:46.952Z",
   "timezone": "UTC"
 };
 
